@@ -1,0 +1,75 @@
+@font-face {
+  font-family: "Mulish-Bold";
+  src: url(../fonts/Mulish-Bold.ttf);
+}
+@font-face {
+  font-family: "Mulish-ExtraBold";
+  src: url(../fonts/Mulish-ExtraBold.ttf);
+}
+@font-face {
+  font-family: "Melistoria";
+  src: url(../fonts/Melistoria.otf);
+}
+@font-face {
+  font-family: "SpaceGrotesk-Bold";
+  src: url(../fonts/SpaceGrotesk-Bold.ttf);
+}
+@font-face {
+  font-family: "SpaceGrotesk-SemiBold";
+  src: url(../fonts/SpaceGrotesk-SemiBold.ttf);
+}
+@font-face {
+  font-family: "SpaceGrotesk-Medium";
+  src: url(../fonts/SpaceGrotesk-Medium.ttf);
+}
+@font-face {
+  font-family: "SpaceGrotesk-Regular";
+  src: url(../fonts/SpaceGrotesk-Regular.ttf);
+}
+
+:root {
+  /* Theme Colors */
+  --brand-color-style1: #4691f2;
+  --brand-color-style2: #1a1313;
+  --brand-color-style3: #000000;
+  --brand-color-style4: #ffffff;
+
+  --secondary-color-black: #000000;
+  --secondary-color-white: #ffffff;
+
+  --gray-color-1: #333333;
+  --gray-color-2: #5b5b5b;
+  --gray-color-3: #828282;
+  --gray-color-4: #c4c4c4;
+  --gray-color-5: #e0e0e0;
+
+
+  /* Font family */
+  --font-family-medium: "SpaceGrotesk-Medium", sans-serif;
+  --font-family-base: "SpaceGrotesk-Regular", sans-serif;
+  --font-family-heading: "SpaceGrotesk-Bold", sans-serif;
+  --font-family-sheading: "SpaceGrotesk-SemiBold", sans-serif;
+  --font-family-bunny: "Melistoria", sans-serif;
+  --font-family-mulish-bold: "Mulish-Bold", sans-serif;
+  --font-family-mulish-extrabold: "Mulish-ExtraBold", sans-serif;
+
+  
+  /* ******* font sizes ******** */
+  --h1-font: 64px;
+  --h2-font: 48px;
+  --h3-font: 36px;
+  --h4-font: 20px;
+  --h5-font: 18px;
+  --h6-font: 16px;
+
+  
+  /* ******** headung sizes ******** */
+  --fs-20: 20px;
+  --fs-16: 16px;
+  --fs-14: 14px;
+  --fs-12: 12px;
+  --fs-10: 10px;
+  --fs-8: 8px;
+
+}
+
