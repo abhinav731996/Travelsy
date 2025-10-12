@@ -37,7 +37,7 @@
               <li><a href="#">Host A Vanue</a></li>
               <li><a href="#">Hotel</a></li>
               <li><a href="#">Blog</a></li>
-              <li><a href="#"><i class="bi bi-search"></i></a></li>
+              <li class="circle"><a href="#"><i class="bi bi-search"></i></a></li>
               <li><button>
                 <a href="#">Contect Us <i class="bi bi-telephone-fill"></i></a>
               </button></li>
@@ -45,6 +45,7 @@
         </div>
       </nav>
     </header>
+
     <main>
       <section class="hero">
         <div class="hero-content">
@@ -60,16 +61,17 @@
           </div>
 
           <div class="hero-images">
+            <div class="banner-images">
             <div class="img-box img1">
               <img src="./assets/images/banner-images/img-1.jpg" alt="travel-image">
             </div>
             <div class="img-box img2">
-              <img src="./assets/images/banner-images/img-2.jpg" alt="travel-image">
-            </div>
-            <div class="img-box img3">
               <img src="./assets/images/banner-images/img-3.jpg" alt="treave-image">
             </div>
-
+            <div class="img-box img3">
+              <img src="./assets/images/banner-images/img-2.jpg" alt="travel-image">
+            </div>
+            </div>
             <div class="join-circle">
               <img src="./assets/images/banner-images/circle-logo.webp" alt="joining-circel">
 
@@ -77,7 +79,50 @@
           </div>
           </div>
       </section>
+      <section class="venue-form">
+         <div class="search-container">
+            <form class="search-form">
+              <input type="text" placeholder="Type Of Venue*" required>
+              <input type="date" placeholder="Pick A Date*" required>
+              <input type="text" placeholder="Zip Code*" required>
+              <button type="submit">
+                Search <span><i class="bi bi-arrow-right"></i></span>
+              </button>
+            </form>
+          </div>
+      </section>
+      
+      <section class="about-us">
+        <div class="left-panel-abt">
+          <div class="about-images">
+            <div class="img-abt img-1">
+              <img src="./assets/images/about-img/img-1.webp" alt="travel-image">
+            </div>
+            <div class="img-abt img-2">
+              <img src="./assets/images/about-img/img-3.webp" alt="travel-image">
+            </div>
+            <div class="img-abt img-3">
+              <img src="./assets/images/about-img/img-2.webp" alt="travel-image">
+            </div>
+          </div>
+        </div>
 
+        <div class="right-panel-abt">
+          <h2>Get About Us</h2>
+          <h4>Moore About Travelsy</h4>
+          <p>Amet cursus sit amet dictum. At erat pellentesque adipiscing commodo. Sit amet volutpat consequat mauris nunc congue nisi vitae suscipit. In arcu cursus euismod quis viverra nibh cras pulvinar. Vulputate eu sceler felis imperdiet proin fermentum. Arcu vitae elementum curabitur vitae nunc sed velit.</p>
+          <br>
+          <p>Rutrum quisque non tellus orci ac. Varius vel pharetra vel turpis nunc eget lorem dolor sed. Interdum posuere lorem ipsum dolor sit. Egestas maecenas pharetra convallis posuere morbi.</p>
+          <ul>
+            <li>Donec adipiscing tristique risus nec feugiat in</li>
+            <li>Donec adipiscing tristique risus nec feugiat in</li>
+            <li>Donec adipiscing tristique risus nec feugiat in</li>
+          </ul>
+          <button type="read more">
+            Reade More <span><i class="bi bi-arrow-right"></i></span>
+          </button>
+        </div>
+      </section>
     </main>
     <footer>
       <div class="container">
